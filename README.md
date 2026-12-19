@@ -8,14 +8,13 @@ MUSIC:
 
 WEBSITE: http://pasteluengas.neocities.org](http://pasteluengas.neocities.org
 
-Programming languages:
+PROGRAMMING LANGUAGES:
   1. HTML, CSS, JS
   2. Python
   3. C
   4. Dart, Flutter
   5. PHP
 
-Currently lowk obsessed with analog and digital audio recording mediums.
-
-cassette 4 track recorder please
+CURRENT OBSESSION:
+Low level shit, asm, microcontrollers and stuff
 ```
